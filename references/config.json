@@ -1,0 +1,7 @@
+{
+  "archive_days": 30,
+  "search_limit": 10,
+  "auto_summarize": true,
+  "memory_dir": "/home/veryboy/.openclaw/workspace/memory",
+  "qmd_collection": "openclaw-workspace"
+}
