@@ -1,49 +1,52 @@
-# Memory Manager for OpenClaw
+# 🧠 Memory Manager for OpenClaw
 
-🧠 Intelligent memory and context management for OpenClaw sessions.
+> Never lose conversation context again
+
+## Quick Start
+
+```bash
+# Search your memory
+./scripts/memory-search.sh "previous work"
+
+# Semantic search (requires QMD)
+./scripts/memory-vsearch.sh "OpenClaw issues"
+
+# Summarize today's sessions
+./scripts/memory-summarize.sh --today
+
+# Archive old files
+./scripts/memory-cleanup.sh --archive
+```
 
 ## Features
 
-- 🔍 **Smart Search**: Full-text and semantic search across memory files
-- 📅 **Auto-Organize**: Sort and archive memory by date/topic
-- 📝 **Summarize**: Generate session summaries automatically
-- 🔄 **Continuity**: Restore context across session restarts
-- ⚡ **QMD Integration**: Vector similarity search when available
+| Feature | Command | Description |
+|---------|---------|-------------|
+| 🔍 Full-text Search | `memory-search.sh` | Search across all memory files |
+| 🧠 Semantic Search | `memory-vsearch.sh` | Vector similarity with QMD |
+| 📝 Summarize | `memory-summarize.sh` | Generate session summaries |
+| 🧹 Auto-Cleanup | `memory-cleanup.sh` | Archive old conversations |
 
 ## Installation
 
 ```bash
-# Copy to OpenClaw workspace skills directory
 cp -r memory-manager ~/.openclaw/workspace/skills/
-
-# Make scripts executable
 chmod +x ~/.openclaw/workspace/skills/memory-manager/scripts/*.sh
 ```
 
-## Usage
+## Documentation
 
-### Search Memory
-```bash
-./scripts/memory-search.sh "previous configuration"
-./scripts/memory-vsearch.sh "OpenClaw setup"  # semantic search
-```
-
-### Organize
-```bash
-./scripts/memory-cleanup.sh --dry-run    # preview
-./scripts/memory-cleanup.sh --archive    # archive old files
-```
-
-### Summarize
-```bash
-./scripts/memory-summarize.sh --today
-```
+- [SKILL.md](SKILL.md) - Skill reference for OpenClaw
+- [PUBLISH.md](PUBLISH.md) - Publishing guide
+- [MARKETING.md](MARKETING.md) - Marketing templates
+- [CHANGELOG.md](CHANGELOG.md) - Release notes
 
 ## Sponsor
 
-⭐ If this skill helps you, please star the repository!
+If this skill helps you:
 
-💖 Support development via [GitHub Sponsors](https://github.com/sponsors/yourusername)
+- ⭐ Star on GitHub
+- 💖 [GitHub Sponsors](https://github.com/sponsors/yourusername)
 
 ## License
 
